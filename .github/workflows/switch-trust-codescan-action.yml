@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Switch Trust Inventory Scan
-        uses: sandbox-quantum/switch-trust-codescan-action@7e261a61f4d052c722f0a384c946f571f142dfd1 # main
+        uses: sandbox-quantum/switch-trust-codescan-action@2bd73a92d685bb9e4309723100b8796fb54ed241   # main
         with:
           switch_trust_instance: https://app.switchagents.ai
           switch_trust_token: ${{ secrets.SWITCH_TRUST_TOKEN }}
